@@ -1,5 +1,7 @@
 # SQL Translator - Fine-Tuning LLaMA 3 with Unsloth
 
+English · [Kurmancî](README.kmr.md)
+
 Fine-tuning pipeline for SQL generation from natural language using LLaMA 3 8B.
 Built by [Happy Hacking Space](https://github.com/HappyHackingSpace).
 
